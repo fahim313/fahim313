@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Fahim Sahriar 👋</h1>
-<h3 align="center">AI/ML Engineer · RAG & AI Agents · Deep Learning</h3>
+<h1 align="center">Hi, I'm Fahim Sahriar</h1>
+<h3 align="center">AI/ML Engineer · Applied ML · RAG & AI Agents</h3>
 
 ---
 
@@ -7,9 +7,9 @@
 
 <img align="right" src="coding.gif" width="150" alt="Developer working at a desk" />
 
-I build practical AI applications, from machine learning models to LLM-powered systems.
+I am an AI/ML Engineer focused on building practical, AI-powered applications that solve real-world problems.
 
-My work includes a multilingual migration assistant using RAG and AI agents, a heart disease predictor with model explainability, and an LSTM-based ticket classifier.
+My work and interests focus on Machine Learning, Deep Learning, LLMs, Retrieval-Augmented Generation (RAG), and AI Agents. I enjoy working across the AI development lifecycle, from data preparation and model development to API integration and deployment.
 
 <br clear="right" />
 
